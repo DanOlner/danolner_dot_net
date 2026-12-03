@@ -52,7 +52,7 @@ Bradford Council commissioned me to produce a rapid, in-depth report on Bradford
 
 - Data visualisation & public communication: created interactive D3/JavaScript/R tools to explain deprivation, inequality and regional change to policy and public audiences, including a '[tale of two countries](http://www.taleoftwocountries.org/)' deprivation index tool and 3D-printed spatial data visualisations for public-sector engagement and accessible formats for blind users (example [here](https://twitter.com/GwilymPryce1/status/877119806117470208/photo/1) - that high peak is the town centre).
 
-- Spatial statistics & population analysis: analysed Dutch microdata to identify demographic boundaries and their effects on residential mobility using logistic modelling; [published](https://journals-sagepub-com.sheffield.idm.oclc.org/doi/full/10.1177/23998083231173696) in Environment & Planning B. 
+- Spatial statistics & population analysis: analysed Dutch microdata to identify demographic boundaries and their effects on residential mobility using logistic modelling; [published](https://journals.sagepub.com/doi/full/10.1177/23998083231173696) in Environment & Planning B. 
 
 - Network analysis & housing markets: built spatial/network models of correlated house-price change across distance and neighbourhood boundaries (R, Java/Processing).
 

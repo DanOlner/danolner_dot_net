@@ -93,7 +93,7 @@
 - Examining "social frontiers" – places with very different demographics pushed right up next to each other – and unpicking how movement differs in those areas
 - [This presentation](https://youtu.be/LL8o68FCMDA?t=31) to the 2021 People Place Policy conference has more info (paper in review).
 - Image is a zoom into the Rotterdam map of frontiers (in black) showing the geography of "non-western" (green) vs at least 3rd generation Dutch households (brown).
-- **[Paper](https://journals-sagepub-com.sheffield.idm.oclc.org/doi/full/10.1177/23998083231173696)**: "The conflicting geographies of social frontiers: Exploring the asymmetric impacts of social frontiers on household mobility in Rotterdam" (Olner, Pryce, van Ham, Janssen). Environment & Planning B, 2023.
+- **[Paper](https://journals.sagepub.com/doi/full/10.1177/23998083231173696)**: "The conflicting geographies of social frontiers: Exploring the asymmetric impacts of social frontiers on household mobility in Rotterdam" (Olner, Pryce, van Ham, Janssen). Environment & Planning B, 2023.
 
 ### House Price Moves in Glasgow
 
